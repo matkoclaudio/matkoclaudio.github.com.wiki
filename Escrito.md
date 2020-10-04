@@ -1,0 +1,1 @@
+Este escrito es una guía para afianzar los conocimientos y pasos de la práctica para obtener una salida gráfica a modo de croquis de ubicación para una publicación científica cualquiera. Vamos a trabajar con QGIS que es un Sistema de Información Geográfica (SIG) basado en Software Libre y de Código Abierto (FOSS).
